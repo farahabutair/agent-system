@@ -1,0 +1,25 @@
+:root {
+  --bg: #f7f4ed;
+  --surface: #f7f4ed;
+  --charcoal: #1c1c1c;
+  --charcoal-83: rgba(28, 28, 28, 0.83);
+  --charcoal-82: rgba(28, 28, 28, 0.82);
+  --charcoal-40: rgba(28, 28, 28, 0.4);
+  --charcoal-4: rgba(28, 28, 28, 0.04);
+  --charcoal-3: rgba(28, 28, 28, 0.03);
+  --muted: #5f5f5d;
+  --border-passive: #eceae4;
+  --border-interactive: rgba(28, 28, 28, 0.4);
+  --off-white: #fcfbf8;
+  --btn-shadow: rgba(0,0,0,0) 0px 0px 0px 0px, rgba(0,0,0,0) 0px 0px 0px 0px,
+    rgba(255,255,255,0.2) 0px 0.5px 0px 0px inset,
+    rgba(0,0,0,0.2) 0px 0px 0px 0.5px inset,
+    rgba(0,0,0,0.05) 0px 1px 2px 0px;
+  --focus-shadow: rgba(0,0,0,0.1) 0px 4px 12px;
+  --font: 'DM Sans', ui-sans-serif, system-ui;
+  --radius-micro: 4px;
+  --radius-std: 6px;
+  --radius-card: 12px;
+  --radius-container: 16px;
+  --radius-pill: 9999px;
+}
